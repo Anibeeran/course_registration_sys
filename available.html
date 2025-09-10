@@ -1,0 +1,35 @@
+    <head>
+        <script type="text/javascript" src="./myscript.js"></script>
+        <style>
+            td{
+                background-color: aliceblue;
+            }
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f0f0f0;
+                text-align: center;
+                margin-top: 70px;
+            }
+        </style>
+    </head>
+<body>
+    <h2 align="center">Available Courses</h2>
+    <table border="1" align="center" style="background-color: black;">
+        <tr align="center" style="background-color: lightblue;">
+            <th width="100">Course Id</th>
+            <th width="150">Course Name</th>
+            <th width="150">Trainer</th>
+            <th width="150">Duration in Weeks</th>
+        </tr>
+
+        <tbody align="center" id="coursetable"></tbody> <!--Table body where rows will be inserted-->
+    </table>
+
+    <script type="text/javascript">
+        window.onload=function(){
+           showCourse();
+        }
+
+    </script>
+</body>
+</html>
